@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.flaziee.gopax'
+  compileSdk 34
+  defaultConfig {
+    applicationId 'com.flaziee.gopax'
+    minSdk 21
+    targetSdk 34
+    versionCode 1
+    versionName 'ARCTIC 0.1'
+  }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
